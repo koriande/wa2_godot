@@ -79,6 +79,9 @@ public partial class Wa2EngineMain : Control
 	public bool DemoMode = false;
 	public string SavPath = "user://";
 	public Language Lang = Language.CN;
+	private bool _waitingForGameFolder;
+	private bool _folderDialogOpen;
+	private FileDialog _folderDialog;
 
 	[Export]
 	public VideoPlayback VideoPlayer;
@@ -415,7 +418,10 @@ public partial class Wa2EngineMain : Control
 	}
 	public override void _ExitTree()
 	{
-		SysSav.Close();
+		if (SysSav != null)
+		{
+			SysSav.Close();
+		}
 	}
 	public override void _Notification(int what)
 	{
@@ -481,11 +487,78 @@ public partial class Wa2EngineMain : Control
 		}
 		else
 		{
-			Wa2Resource.ResPath = "res://assets/";
+			string savedPath = Wa2GamePath.LoadSavedPath();
+			if (Wa2GamePath.IsValidGameFolder(savedPath, Lang, out _))
+			{
+				Wa2Resource.ResPath = savedPath;
+			}
+			else
+			{
+				Wa2Resource.ResPath = "";
+				_waitingForGameFolder = true;
+			}
 		}
 
 		Wa2LangAssets.ApplyLanguageResources(this, Lang == Language.JP);
+		if (_waitingForGameFolder)
+		{
+			OpenGameFolderPicker();
+		}
 	}
+
+	private void OpenGameFolderPicker()
+	{
+		if (_folderDialogOpen)
+		{
+			return;
+		}
+		_folderDialogOpen = true;
+		_folderDialog = new FileDialog
+		{
+			UseNativeDialog = true,
+			Access = FileDialog.AccessEnum.Filesystem,
+			FileMode = FileDialog.FileModeEnum.OpenDir,
+			Title = "选择 WHITE ALBUM2 游戏资源文件夹",
+			CurrentDir = Wa2GamePath.GetDialogStartDir(),
+		};
+		_folderDialog.DirSelected += OnGameFolderSelected;
+		_folderDialog.Canceled += OnGameFolderPickerCanceled;
+		AddChild(_folderDialog);
+		_folderDialog.PopupCentered(new Vector2I(700, 500));
+	}
+
+	private void CloseGameFolderPicker()
+	{
+		if (_folderDialog != null)
+		{
+			_folderDialog.QueueFree();
+			_folderDialog = null;
+		}
+		_folderDialogOpen = false;
+	}
+
+	private void OnGameFolderSelected(string folder)
+	{
+		CloseGameFolderPicker();
+		if (!Wa2GamePath.IsValidGameFolder(folder, Lang, out string missingFile))
+		{
+			OS.Alert($"所选文件夹不是有效的游戏资源目录。\n缺少: {missingFile}", "WHITE ALBUM2");
+			OpenGameFolderPicker();
+			return;
+		}
+		string selectedPath = Wa2GamePath.Normalize(folder);
+		Wa2GamePath.SavePath(selectedPath);
+		Wa2Resource.ResPath = selectedPath;
+		_waitingForGameFolder = false;
+	}
+
+	private void OnGameFolderPickerCanceled()
+	{
+		CloseGameFolderPicker();
+		OS.Alert("未选择游戏资源文件夹，游戏将退出。", "WHITE ALBUM2");
+		GetTree().Quit();
+	}
+
 	public void InitGame()
 	{
 
@@ -776,7 +849,7 @@ public partial class Wa2EngineMain : Control
 					InitGame();
 				}
 			}
-			else
+			else if (!_waitingForGameFolder)
 			{
 				InitGame();
 			}
