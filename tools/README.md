@@ -31,8 +31,8 @@ python3 tools/extract_assets.py --game-root "/path/to/【PC】白色相簿2"
 The script writes into the project's ignored `assets/` directories:
 
 ```text
-assets/grp/        shared images + Chinese-patch bitmap overrides + .ani files
-assets/grp_jp/     Japanese versions of the Chinese-patch overlapped bitmaps
+assets/grp/        referenced shared images + Chinese-patch bitmap overrides + .ani files
+assets/grp_jp/     Japanese versions of the referenced Chinese-patch bitmap overrides
 assets/icon/       original application icon from WA2.exe / WA2_chs.exe
 assets/fonts/cn/   Chinese bitmap fonts
 assets/fonts/jp/   Japanese bitmap fonts

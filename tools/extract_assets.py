@@ -8,7 +8,7 @@ must live inside the project because scenes reference them directly:
 
   assets/grp/*.png        shared images and Chinese-patch overrides
   assets/grp/*.ani        referenced animation descriptors
-  assets/grp_jp/*.png     Japanese versions of the patch-overridden images
+  assets/grp_jp/*.png     Japanese versions of the referenced patch-overridden images
   assets/icon/wa2_icon.png original application icon from WA2.exe/WA2_chs.exe
   assets/fonts/cn/*.png   Chinese bitmap fonts (fon.pak)
   assets/fonts/jp/*.png   Japanese bitmap fonts (fnt.pak)
@@ -343,8 +343,8 @@ def main():
         )
 
     grp_refs, ani_refs, se_refs = discover_references(project)
-    for path in overrides.values():
-        grp_refs.add(path.stem + ".png")
+    referenced_bases = {name[:-4].lower() for name in grp_refs}
+    used_overrides = {base: path for base, path in overrides.items() if base in referenced_bases}
 
     by_root = {e[0]: e for e in read_entries(game / "grp.pak")}
     by_ic = {e[0]: e for e in read_entries(game / "IC" / "grp.pak")}
@@ -376,9 +376,9 @@ def main():
         print("grp  %-28s <- %s/%s  %dx%d" % (name, pak, src, w, h))
         grp_written += 1
 
-    # Japanese counterparts for every image overridden by the Chinese patch.
+    # Japanese counterparts only for referenced images overridden by the Chinese patch.
     jp_written = 0
-    for base, override_path in sorted(overrides.items()):
+    for base, override_path in sorted(used_overrides.items()):
         src = base + ".tga"
         pak, entry = find_entry(by_root, by_ic, src)
         out_name = override_path.stem + ".png"
@@ -447,7 +447,7 @@ def main():
     print(
         "\nExtracted %d CN images (%d Chinese overrides), %d JP override images, %d animation files, "
         "%d sounds, %d font images, %d icon into %s"
-        % (grp_written, len(overrides), jp_written, ani_written, se_unique, font_written, icon_written, out)
+        % (grp_written, len(used_overrides), jp_written, ani_written, se_unique, font_written, icon_written, out)
     )
     print("Next: run Godot's import (for example `godot --headless --path . --import`) before exporting.")
     return 0
