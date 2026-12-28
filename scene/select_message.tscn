@@ -3,9 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://b3sot7vbpf87a" path="res://assets/grp/sys_00200.png" id="1_3nk4o"]
 [ext_resource type="Script" uid="uid://bw2yrbh3dv6cy" path="res://script/Wa2Label.cs" id="2_2tuhy"]
 [ext_resource type="Script" uid="uid://dtrui25ruhl6x" path="res://script/SelectMessage.cs" id="2_3ecsp"]
-[ext_resource type="Texture2D" uid="uid://5kbfgvw6ji0n" path="res://assets/fonts/cn/本体80.png" id="3_3ecsp"]
 [ext_resource type="AudioStream" uid="uid://caakf0ogaxmry" path="res://assets/se/SE_9212.WAV" id="3_ktgq3"]
-[ext_resource type="Texture2D" uid="uid://chfn0a4coi33q" path="res://assets/fonts/cn/袋影80.png" id="4_ktgq3"]
 [ext_resource type="Texture2D" uid="uid://b00b3ohlp8u5" path="res://assets/grp/sys_00011.png" id="5_va5ci"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ioubw"]
@@ -41,8 +39,6 @@ texture = SubResource("AtlasTexture_wrrn3")
 [node name="TextLabel" type="Node2D" parent="."]
 position = Vector2(118, 18)
 script = ExtResource("2_2tuhy")
-FontTexture = ExtResource("3_3ecsp")
-ShadowTexture = ExtResource("4_ktgq3")
 
 [node name="TextureRect2" type="TextureRect" parent="."]
 visible = false

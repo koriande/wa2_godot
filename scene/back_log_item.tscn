@@ -2,9 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bw2yrbh3dv6cy" path="res://script/Wa2Label.cs" id="1_c0jps"]
 [ext_resource type="Script" uid="uid://dds4346y66edm" path="res://script/BackLogItem.cs" id="1_eg7q6"]
-[ext_resource type="Texture2D" uid="uid://5kbfgvw6ji0n" path="res://assets/fonts/cn/本体80.png" id="3_cbnvi"]
 [ext_resource type="Script" uid="uid://dpe74rbpryjms" path="res://script/Wa2Button.cs" id="4_cbnvi"]
-[ext_resource type="Texture2D" uid="uid://chfn0a4coi33q" path="res://assets/fonts/cn/袋影80.png" id="4_q4g71"]
 [ext_resource type="Texture2D" uid="uid://2bqcuab0lcin" path="res://assets/grp/sys_00031.png" id="5_cbnvi"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_q4g71"]
@@ -38,15 +36,11 @@ TextLabel = NodePath("Text")
 [node name="Name" type="Node2D" parent="."]
 position = Vector2(62, 4)
 script = ExtResource("1_c0jps")
-FontTexture = ExtResource("3_cbnvi")
-ShadowTexture = ExtResource("4_q4g71")
 metadata/_custom_type_script = "uid://bw2yrbh3dv6cy"
 
 [node name="Text" type="Node2D" parent="."]
 position = Vector2(63, 42)
 script = ExtResource("1_c0jps")
-FontTexture = ExtResource("3_cbnvi")
-ShadowTexture = ExtResource("4_q4g71")
 metadata/_custom_type_script = "uid://bw2yrbh3dv6cy"
 
 [node name="Wa2Button" type="TextureButton" parent="."]

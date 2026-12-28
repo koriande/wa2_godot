@@ -4,8 +4,6 @@
 [ext_resource type="AudioStream" uid="uid://caakf0ogaxmry" path="res://assets/se/SE_9212.WAV" id="2_k5oa6"]
 [ext_resource type="Texture2D" uid="uid://ckbyoqn3i37hr" path="res://assets/grp/sys_01010.png" id="3_smn8n"]
 [ext_resource type="Script" uid="uid://bw2yrbh3dv6cy" path="res://script/Wa2Label.cs" id="7_smn8n"]
-[ext_resource type="Texture2D" uid="uid://5kbfgvw6ji0n" path="res://assets/fonts/cn/本体80.png" id="8_7aix8"]
-[ext_resource type="Texture2D" uid="uid://chfn0a4coi33q" path="res://assets/fonts/cn/袋影80.png" id="8_xnv3s"]
 [ext_resource type="Texture2D" uid="uid://ckw21mfpbxspf" path="res://assets/grp/sys_01016.png" id="9_01016"]
 [ext_resource type="Texture2D" uid="uid://c04k4ll3xpvgm" path="res://assets/grp/sys_01015.png" id="10_01015"]
 
@@ -113,8 +111,6 @@ label_settings = SubResource("LabelSettings_k5oa6")
 [node name="FirstSentence" type="Node2D" parent="."]
 position = Vector2(198, 44)
 script = ExtResource("7_smn8n")
-FontTexture = ExtResource("8_7aix8")
-ShadowTexture = ExtResource("8_xnv3s")
 Shadow = false
 FontSize = 20
 metadata/_custom_type_script = "uid://bw2yrbh3dv6cy"
