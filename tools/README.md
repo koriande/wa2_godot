@@ -71,10 +71,14 @@ the matching Godot export templates and platform SDKs.
 Output files are written to the paths configured in `export_presets.cfg`:
 
 ```text
-build/wa2_godot_<lang>_macos_universal.dmg
+build/wa2_godot_<lang>_macos_arm64.dmg
 build/wa2_godot_<lang>_android_arm64.apk
 build/wa2_godot_<lang>_windows_x86_64.zip
 ```
+
+The macOS presets target **arm64**. If you need a universal macOS build,
+rebuild the WMV plugin and FFmpeg for x86_64 as well and change the macOS
+presets' architecture and output names yourself.
 
 For macOS, the build script exports directly to a `WHITE ALBUM2.app` bundle,
 sets its Info.plist display name, re-signs it, and packages the DMG. Use
