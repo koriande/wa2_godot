@@ -15,6 +15,8 @@ licensed under the Apache License, Version 2.0 in
 /wa2.csproj
 /default_bus_layout.tres
 /export_presets.cfg
+/tools/**/*.py
+/tools/**/*.md
 ```
 
 Anyone may fork, use, modify, port, and redistribute these covered files in a
@@ -24,7 +26,7 @@ redistributor must still comply with Apache-2.0, including providing the
 license, marking modified files, and retaining applicable attribution and
 NOTICE information.
 
-The scripts implement resource loading, runtime behavior, and Godot integration.
+The scripts implement resource loading, runtime behavior, and Godot integration. The tools directory contains local asset extraction utilities for preparing a development copy of the project.
 The shaders and animation resources are contributor-authored implementations
 created by reference to visible game behavior and effects, without copying
 original source code. The scenes contain contributor-authored Godot node

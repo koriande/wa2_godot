@@ -9,6 +9,11 @@
 ## 平台支持
 理论上支持 Godot 4.7 支持的所有平台，目前仅在 macOS 上经过比较完整的测试，其他平台的编译产物视为 experimental 状态。
 
+## 从源码构建
+1. 安装 Godot 4.7 .NET 和目标平台的导出模板。
+2. 准备带中文补丁的 PC 版游戏目录，运行 `python3 tools/extract_assets.py --game-root "/path/to/游戏目录"`，提取界面图片、位图字体和系统音效；详细说明见 [tools/README.md](tools/README.md)。
+3. 用 Godot 打开项目（或执行 `godot --headless --path . --import`）导入资源，然后使用导出预设构建。
+
 ## 许可与素材边界
 
 本仓库不适用统一的项目级 MIT 许可证，具体范围见 [LICENSE](LICENSE)：
