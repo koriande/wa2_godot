@@ -13,6 +13,7 @@ are not extracted here; they are read directly from the game folder at runtime.
 - A PC game folder with the Chinese patch installed. The tool needs these files
   in that folder:
 
+  - `WA2.exe` or `WA2_chs.exe` (for the original application icon)
   - `grp.pak` and `IC/grp.pak`
   - `SE.PAK`
   - `fnt.pak` (Japanese bitmap fonts)
@@ -32,6 +33,7 @@ The script writes into the project's ignored `assets/` directories:
 ```text
 assets/grp/        shared images + Chinese-patch bitmap overrides + .ani files
 assets/grp_jp/     Japanese versions of the Chinese-patch overlapped bitmaps
+assets/icon/       original application icon from WA2.exe / WA2_chs.exe
 assets/fonts/cn/   Chinese bitmap fonts
 assets/fonts/jp/   Japanese bitmap fonts
 assets/se/         system sound effects

@@ -9,6 +9,7 @@ must live inside the project because scenes reference them directly:
   assets/grp/*.png        shared images and Chinese-patch overrides
   assets/grp/*.ani        referenced animation descriptors
   assets/grp_jp/*.png     Japanese versions of the patch-overridden images
+  assets/icon/wa2_icon.png original application icon from WA2.exe/WA2_chs.exe
   assets/fonts/cn/*.png   Chinese bitmap fonts (fon.pak)
   assets/fonts/jp/*.png   Japanese bitmap fonts (fnt.pak)
   assets/se/*.WAV         system sound effects (SE.PAK)
@@ -171,6 +172,124 @@ def find_entry(by_root, by_ic, name):
     return None, None
 
 
+def _decode_icon_dib(blob, width, height):
+    """Decode a 32-bit bottom-up DIB icon image to RGBA bytes."""
+    if len(blob) < 40:
+        raise ValueError("icon DIB too short")
+    header_size = struct.unpack_from("<I", blob, 0)[0]
+    if header_size < 40:
+        raise ValueError("unsupported icon DIB header")
+    bw, bh = struct.unpack_from("<ii", blob, 4)
+    _planes, bit_count, compression = struct.unpack_from("<HHI", blob, 12)
+    if bw <= 0 or bh <= 0 or compression != 0 or bit_count != 32:
+        raise ValueError("unsupported icon bitmap format (expected 32-bit BI_RGB)")
+    if bw != width or height <= 0:
+        raise ValueError("icon size mismatch")
+    row_stride = width * 4
+    pixel_offset = header_size
+    if len(blob) < pixel_offset + row_stride * height:
+        raise ValueError("truncated icon bitmap")
+    rgba = bytearray(width * height * 4)
+    for y in range(height):
+        src_row = pixel_offset + (height - 1 - y) * row_stride
+        for x in range(width):
+            b, g, r, a = blob[src_row + x * 4:src_row + x * 4 + 4]
+            dst = (y * width + x) * 4
+            rgba[dst:dst + 4] = bytes((r, g, b, a))
+    return bytes(rgba)
+
+
+def extract_executable_icon_png(exe_path):
+    """Return (png_bytes, width, height) for the largest icon in a PE executable."""
+    data = Path(exe_path).read_bytes()
+    if data[:2] != b"MZ":
+        raise ValueError("not a PE executable")
+    pe = struct.unpack_from("<I", data, 0x3c)[0]
+    if data[pe:pe + 4] != b"PE\0\0":
+        raise ValueError("not a PE executable")
+    num_sections = struct.unpack_from("<H", data, pe + 6)[0]
+    optional_size = struct.unpack_from("<H", data, pe + 20)[0]
+    optional = pe + 24
+    magic = struct.unpack_from("<H", data, optional)[0]
+    if magic == 0x10B:
+        data_dir = optional + 96
+    elif magic == 0x20B:
+        data_dir = optional + 112
+    else:
+        raise ValueError("unknown PE optional header")
+    rsrc_rva, _rsrc_size = struct.unpack_from("<II", data, data_dir + 2 * 8)
+    if rsrc_rva == 0:
+        raise ValueError("executable has no resource section")
+
+    sections = []
+    section_table = optional + optional_size
+    for i in range(num_sections):
+        off = section_table + i * 40
+        vsize, vaddr, rawsize, rawptr = struct.unpack_from("<IIII", data, off + 8)
+        sections.append((vaddr, vsize, rawptr, rawsize))
+
+    def rva_to_offset(rva):
+        for vaddr, vsize, rawptr, rawsize in sections:
+            if vaddr <= rva < vaddr + max(vsize, rawsize):
+                return rawptr + (rva - vaddr)
+        raise ValueError("resource RVA outside sections")
+
+    base = rva_to_offset(rsrc_rva)
+
+    def directory_entries(offset):
+        count_named, count_id = struct.unpack_from("<HH", data, base + offset + 12)
+        result = []
+        for i in range(count_named + count_id):
+            name, sub = struct.unpack_from("<II", data, base + offset + 16 + i * 8)
+            result.append((name, sub))
+        return result
+
+    def resource_type(type_id):
+        found = {}
+        for name, sub in directory_entries(0):
+            if name != type_id:
+                continue
+            type_dir = sub & 0x7FFFFFFF
+            for resource_id, sub2 in directory_entries(type_dir):
+                if not (sub2 & 0x80000000):
+                    continue
+                resource_dir = sub2 & 0x7FFFFFFF
+                for _lang, sub3 in directory_entries(resource_dir):
+                    if sub3 & 0x80000000:
+                        continue
+                    entry_offset = base + (sub3 & 0x7FFFFFFF)
+                    rva, size = struct.unpack_from("<II", data, entry_offset)
+                    raw = rva_to_offset(rva)
+                    found[resource_id] = data[raw:raw + size]
+                    break
+        return found
+
+    icons = resource_type(3)       # RT_ICON
+    groups = resource_type(14)     # RT_GROUP_ICON
+    if not icons or not groups:
+        raise ValueError("no icon resources found")
+    group = groups[min(groups)]
+    _reserved, _type, count = struct.unpack_from("<HHH", group, 0)
+    best = None
+    for i in range(count):
+        w, h, _colors, _res, _planes, bits, _size, icon_id = struct.unpack_from(
+            "<BBBBHHIH", group, 6 + i * 14
+        )
+        blob = icons.get(icon_id)
+        if blob is None:
+            continue
+        w, h = w or 256, h or 256
+        if best is None or w * h > best[0]:
+            best = (w * h, w, h, bits, blob)
+    if best is None:
+        raise ValueError("icon group references no icon images")
+    _area, width, height, _bits, blob = best
+    if blob[:8] == b"\x89PNG\r\n\x1a\n":
+        return blob, width, height
+    rgba = _decode_icon_dib(blob, width, height)
+    return encode_png_rgba(width, height, rgba), width, height
+
+
 def main():
     default_project = Path(__file__).resolve().parent.parent
     parser = argparse.ArgumentParser(
@@ -206,6 +325,15 @@ def main():
             raise SystemExit(
                 "error: missing %s in game folder %s; install the Chinese patch first" % (required, game)
             )
+    exe_path = None
+    for candidate in ("WA2_chs.exe", "WA2.exe"):
+        if (game / candidate).is_file():
+            exe_path = game / candidate
+            break
+    if exe_path is None:
+        raise SystemExit(
+            "error: WA2.exe or WA2_chs.exe is required to extract the application icon"
+        )
     override_dir = game / "grp"
     overrides = {p.stem.lower(): p for p in override_dir.glob("*.tga")} if override_dir.is_dir() else {}
     if not overrides:
@@ -222,6 +350,7 @@ def main():
     by_ic = {e[0]: e for e in read_entries(game / "IC" / "grp.pak")}
 
     (out / "assets" / "grp").mkdir(parents=True, exist_ok=True)
+    (out / "assets" / "icon").mkdir(parents=True, exist_ok=True)
     (out / "assets" / "grp_jp").mkdir(parents=True, exist_ok=True)
     (out / "assets" / "se").mkdir(parents=True, exist_ok=True)
     (out / "assets" / "fonts" / "cn").mkdir(parents=True, exist_ok=True)
@@ -299,6 +428,16 @@ def main():
             print("font %-8s %-20s <- %s/%s  %dx%d" % (lang, dst_name, pak_name, src_name, w, h))
             font_written += 1
 
+    icon_written = 0
+    try:
+        icon_png, icon_w, icon_h = extract_executable_icon_png(exe_path)
+    except Exception as error:
+        missing.append(("icon", "%s (%s)" % (exe_path.name, error)))
+    else:
+        (out / "assets" / "icon" / "wa2_icon.png").write_bytes(icon_png)
+        print("icon %-28s <- %s  %dx%d" % ("wa2_icon.png", exe_path.name, icon_w, icon_h))
+        icon_written = 1
+
     if missing:
         print("\nMissing resources:", file=sys.stderr)
         for kind, name in missing:
@@ -307,8 +446,8 @@ def main():
 
     print(
         "\nExtracted %d CN images (%d Chinese overrides), %d JP override images, %d animation files, "
-        "%d sounds, %d font images into %s"
-        % (grp_written, len(overrides), jp_written, ani_written, se_unique, font_written, out)
+        "%d sounds, %d font images, %d icon into %s"
+        % (grp_written, len(overrides), jp_written, ani_written, se_unique, font_written, icon_written, out)
     )
     print("Next: run Godot's import (for example `godot --headless --path . --import`) before exporting.")
     return 0
