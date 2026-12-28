@@ -1,6 +1,6 @@
 # Subtitle Data Notice
 
-`assets/sub.yaml` contains mixed third-party subtitle and translation data. It
+`../assets/sub.yaml` contains mixed third-party subtitle and translation data. It
 is distributed separately from the Apache-2.0 porting code and is not covered
 by `PORTING_CODE.md`.
 
@@ -26,4 +26,4 @@ those portions.
 
 Anyone redistributing this repository must independently verify the relevant
 rights and attribution. An Apache-only or commercial port should remove or
-replace `assets/sub.yaml` unless the distributor obtains sufficient permission.
+replace `../assets/sub.yaml` unless the distributor obtains sufficient permission.

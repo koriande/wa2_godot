@@ -18,7 +18,7 @@ subject to their respective licenses and notices.
 
 The contributor-authored scripts, shaders, Godot scenes, animation
 configuration, font mapping, and project integration files identified in
-`PORTING_CODE.md` are licensed under the Apache License, Version 2.0. The
+`docs/PORTING_CODE.md` are licensed under the Apache License, Version 2.0. The
 complete license text is in `LICENSES/Apache-2.0.txt`.
 
 This grant covers only the original implementation contained in those files.
@@ -59,11 +59,11 @@ This project is unofficial and is not affiliated with or endorsed by AQUAPLUS.
 
 6. Third-party notices
 
-See `PORTING_CODE.md`, `NOTICE`, `THIRD_PARTY_NOTICES.md`, `ASSET_POLICY.md`,
+See `docs/PORTING_CODE.md`, `NOTICE`, `docs/THIRD_PARTY_NOTICES.md`, `docs/ASSET_POLICY.md`,
 `LICENSES`, and component-level license files for additional terms and
 repository boundaries.
 
 Contributors must submit only material they created themselves or are authorized
-to distribute. Contributions to paths listed in `PORTING_CODE.md` are provided
+to distribute. Contributions to paths listed in `docs/PORTING_CODE.md` are provided
 under Apache-2.0. Contributions to `addons/wmv_video` are provided under that
 component's MIT License unless a file clearly states otherwise.

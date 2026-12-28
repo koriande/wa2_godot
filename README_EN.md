@@ -38,18 +38,18 @@ The Windows and Android native libraries are included in the plugin's `bin` dire
 
 This repository is not covered by a single project-wide MIT license. See [LICENSE](LICENSE) for the exact scope:
 
-- Contributor-authored resource readers, shaders, Godot scenes, animation configuration, font mapping, and project configuration explicitly listed in [PORTING_CODE.md](PORTING_CODE.md) are licensed under Apache License 2.0. Anyone may fork, modify, port, and redistribute them without opening a pull request, requesting separate approval, or contributing changes back to this repository.
+- Contributor-authored resource readers, shaders, Godot scenes, animation configuration, font mapping, and project configuration explicitly listed in [PORTING_CODE.md](docs/PORTING_CODE.md) are licensed under Apache License 2.0. Anyone may fork, modify, port, and redistribute them without opening a pull request, requesting separate approval, or contributing changes back to this repository.
 - Contributor-authored plugin source, build tools, and documentation under `addons/wmv_video` are licensed under the MIT License in that directory.
 - FFmpeg, godot-cpp, libwinpthread, and YamlDotNet remain subject to their respective licenses.
-- `assets/sub.yaml` contains mixed third-party subtitle data credited to Moegirlpedia and CK-GAL. It is not covered by Apache-2.0. See [SUBTITLE_NOTICE.md](SUBTITLE_NOTICE.md) for details.
-- This repository grants no permission to copy, modify, redistribute, or sell files that are not explicitly covered by `PORTING_CODE.md`, a component license, or a file-level SPDX identifier.
+- `assets/sub.yaml` contains mixed third-party subtitle data credited to Moegirlpedia and CK-GAL. It is not covered by Apache-2.0. See [SUBTITLE_NOTICE.md](docs/SUBTITLE_NOTICE.md) for details.
+- This repository grants no permission to copy, modify, redistribute, or sell files that are not explicitly covered by `docs/PORTING_CODE.md`, a component license, or a file-level SPDX identifier.
 - Source availability alone does not imply an open-source or redistribution license.
 
-This repository does not license the original WHITE ALBUM2 software, data, story, movies, audio, images, fonts, trademarks, or content extracted, transcribed, translated, converted, or decompiled from them. Content without sufficient redistribution permission must not be committed or published. Users must provide legally obtained original game resources locally. See [ASSET_POLICY.md](ASSET_POLICY.md) for repository rules and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party component versions and licenses.
+This repository does not license the original WHITE ALBUM2 software, data, story, movies, audio, images, fonts, trademarks, or content extracted, transcribed, translated, converted, or decompiled from them. Content without sufficient redistribution permission must not be committed or published. Users must provide legally obtained original game resources locally. See [ASSET_POLICY.md](docs/ASSET_POLICY.md) for repository rules and [THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md) for third-party component versions and licenses.
 
 ## Porting to Other Platforms
 
-Anyone may directly fork, modify, port, and publish the Apache-2.0 files listed in [PORTING_CODE.md](PORTING_CODE.md). No pull request, separate approval, or contribution of modifications back to this repository is required. Redistributions must include the Apache-2.0 license and [NOTICE](NOTICE), retain applicable copyright and attribution notices, and identify changes in modified files.
+Anyone may directly fork, modify, port, and publish the Apache-2.0 files listed in [PORTING_CODE.md](docs/PORTING_CODE.md). No pull request, separate approval, or contribution of modifications back to this repository is required. Redistributions must include the Apache-2.0 license and [NOTICE](NOTICE), retain applicable copyright and attribution notices, and identify changes in modified files.
 
 Recommended porting workflow:
 
