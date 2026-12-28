@@ -1,18 +1,18 @@
 [gd_scene load_steps=272 format=3 uid="uid://8iltc13k4sm1"]
 
-[ext_resource type="Script" uid="uid://b5kx876bryffm" path="res://script/Wa2AdvMain.cs" id="1_mc03i"]
-[ext_resource type="Texture2D" uid="uid://dxdw1w7apeaqj" path="res://assets/grp/sys_00001.png" id="2_n2b20"]
-[ext_resource type="Texture2D" uid="uid://dapodc5hl2xfu" path="res://assets/grp/sys_00000.png" id="3_n2b20"]
-[ext_resource type="Script" uid="uid://qsw3xkgywsql" path="res://script/Wa2Label.cs" id="4_cjs8f"]
-[ext_resource type="Texture2D" uid="uid://cmgdubqht36c6" path="res://assets/fonts/cn/本体80.png" id="5_5s8hw"]
-[ext_resource type="Texture2D" uid="uid://kphqvd0w7amu" path="res://assets/fonts/cn/袋影80.png" id="6_cwlbo"]
-[ext_resource type="Texture2D" uid="uid://cv0it6rp3o5fk" path="res://assets/grp/page_01.png" id="7_pe64g"]
-[ext_resource type="Texture2D" uid="uid://dy70fdewudf72" path="res://assets/grp/page_02.png" id="8_wrrn3"]
+[ext_resource type="Script" uid="uid://d0ul1dp1i4ncx" path="res://script/Wa2AdvMain.cs" id="1_mc03i"]
+[ext_resource type="Texture2D" uid="uid://c0divlgh31yg5" path="res://assets/grp/sys_00001.png" id="2_n2b20"]
+[ext_resource type="Texture2D" uid="uid://h6ukrg1fhjwt" path="res://assets/grp/sys_00000.png" id="3_n2b20"]
+[ext_resource type="Script" uid="uid://bw2yrbh3dv6cy" path="res://script/Wa2Label.cs" id="4_cjs8f"]
+[ext_resource type="Texture2D" uid="uid://5kbfgvw6ji0n" path="res://assets/fonts/cn/本体80.png" id="5_5s8hw"]
+[ext_resource type="Texture2D" uid="uid://chfn0a4coi33q" path="res://assets/fonts/cn/袋影80.png" id="6_cwlbo"]
+[ext_resource type="Texture2D" uid="uid://dk330wylqvu1o" path="res://assets/grp/page_01.png" id="7_pe64g"]
+[ext_resource type="Texture2D" uid="uid://b1g7w2e2c2l77" path="res://assets/grp/page_02.png" id="8_wrrn3"]
 [ext_resource type="PackedScene" uid="uid://c7lxvocpmkbiu" path="res://scene/select_message.tscn" id="9_ioubw"]
-[ext_resource type="Script" uid="uid://cfj5h2ne5rpx" path="res://script/Wa2Button.cs" id="9_pe64g"]
-[ext_resource type="Texture2D" uid="uid://cl7qv3whydsvd" path="res://assets/grp/sys_00010.png" id="11_pr5sd"]
-[ext_resource type="AudioStream" uid="uid://dqvue5cndqhqh" path="res://assets/se/SE_9212.WAV" id="11_y4c0q"]
-[ext_resource type="Texture2D" uid="uid://dl8c41uirpqks" path="res://assets/grp/sys_00011.png" id="13_y4c0q"]
+[ext_resource type="Script" uid="uid://dpe74rbpryjms" path="res://script/Wa2Button.cs" id="9_pe64g"]
+[ext_resource type="Texture2D" uid="uid://dla6usyqfurmp" path="res://assets/grp/sys_00010.png" id="11_pr5sd"]
+[ext_resource type="AudioStream" uid="uid://caakf0ogaxmry" path="res://assets/se/SE_9212.WAV" id="11_y4c0q"]
+[ext_resource type="Texture2D" uid="uid://b00b3ohlp8u5" path="res://assets/grp/sys_00011.png" id="13_y4c0q"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_j6ob6"]
 atlas = ExtResource("7_pe64g")
@@ -1887,7 +1887,7 @@ texture_normal = SubResource("AtlasTexture_c5gl5")
 stretch_mode = 0
 script = ExtResource("9_pe64g")
 ClickStream = ExtResource("11_y4c0q")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="QLoad" type="TextureButton" parent="HBoxContainer"]
 visible = false
@@ -1900,7 +1900,7 @@ texture_normal = SubResource("AtlasTexture_mqsrd")
 stretch_mode = 0
 script = ExtResource("9_pe64g")
 ClickStream = ExtResource("11_y4c0q")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Save" type="TextureButton" parent="HBoxContainer"]
 custom_minimum_size = Vector2(48, 48)

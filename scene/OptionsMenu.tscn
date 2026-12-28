@@ -1,19 +1,19 @@
 [gd_scene load_steps=63 format=3 uid="uid://du2ied53oeq1x"]
 
 [ext_resource type="PackedScene" uid="uid://bopft70o0x3ub" path="res://scene/BasePage.tscn" id="1_rxglr"]
-[ext_resource type="Script" uid="uid://dmtoyob7b1fd4" path="res://script/OptionsMenu.cs" id="2_kvry6"]
-[ext_resource type="Texture2D" uid="uid://cs88wy18tqrie" path="res://assets/grp/sys_03100.png" id="3_jifwb"]
-[ext_resource type="Texture2D" uid="uid://cxcac7l55fsxn" path="res://assets/grp/sys_03101.png" id="4_li33v"]
-[ext_resource type="Texture2D" uid="uid://bncns7kx0uwam" path="res://assets/grp/sys_03201.png" id="5_kvry6"]
-[ext_resource type="Texture2D" uid="uid://cwovt81xtj7yv" path="res://assets/grp/sys_03102.png" id="5_x3o0d"]
-[ext_resource type="AudioStream" uid="uid://dqvue5cndqhqh" path="res://assets/se/SE_9212.WAV" id="6_m5qo3"]
-[ext_resource type="Texture2D" uid="uid://b6o6i1jp01in" path="res://assets/grp/sys_03010.png" id="6_p84jc"]
-[ext_resource type="Texture2D" uid="uid://c1t1iwtryj5fs" path="res://assets/grp/sys_03211.png" id="7_li33v"]
-[ext_resource type="Texture2D" uid="uid://c5e2xfl7niho" path="res://assets/grp/sys_03011.png" id="7_m5qo3"]
-[ext_resource type="Texture2D" uid="uid://d3cfeqhjrsfdk" path="res://assets/grp/sys_03221.png" id="8_jifwb"]
-[ext_resource type="Script" uid="uid://cfj5h2ne5rpx" path="res://script/Wa2Button.cs" id="8_ojnhc"]
-[ext_resource type="AudioStream" uid="uid://cj3qrdicoboyc" path="res://assets/se/SE_9015.WAV" id="12_x3o0d"]
-[ext_resource type="Texture2D" uid="uid://b7wqbgiv44x5r" path="res://assets/grp/sys_03030.png" id="13_p84jc"]
+[ext_resource type="Script" uid="uid://u4i4jrdjd3n1" path="res://script/OptionsMenu.cs" id="2_kvry6"]
+[ext_resource type="Texture2D" uid="uid://vxyr16qxb82u" path="res://assets/grp/sys_03100.png" id="3_jifwb"]
+[ext_resource type="Texture2D" uid="uid://l4gyqh0e65fq" path="res://assets/grp/sys_03101.png" id="4_li33v"]
+[ext_resource type="Texture2D" uid="uid://ir6ltsma1yok" path="res://assets/grp/sys_03201.png" id="5_kvry6"]
+[ext_resource type="Texture2D" uid="uid://db5sunbv5jkx0" path="res://assets/grp/sys_03102.png" id="5_x3o0d"]
+[ext_resource type="AudioStream" uid="uid://caakf0ogaxmry" path="res://assets/se/SE_9212.WAV" id="6_m5qo3"]
+[ext_resource type="Texture2D" uid="uid://bdb7av8mdniii" path="res://assets/grp/sys_03010.png" id="6_p84jc"]
+[ext_resource type="Texture2D" uid="uid://bb1fu2s3h4oo7" path="res://assets/grp/sys_03211.png" id="7_li33v"]
+[ext_resource type="Texture2D" uid="uid://b51gfnfamcj1b" path="res://assets/grp/sys_03011.png" id="7_m5qo3"]
+[ext_resource type="Texture2D" uid="uid://r75f2t412i6f" path="res://assets/grp/sys_03221.png" id="8_jifwb"]
+[ext_resource type="Script" uid="uid://dpe74rbpryjms" path="res://script/Wa2Button.cs" id="8_ojnhc"]
+[ext_resource type="AudioStream" uid="uid://vshbnt3jq62c" path="res://assets/se/SE_9015.WAV" id="12_x3o0d"]
+[ext_resource type="Texture2D" uid="uid://jrmoqvdnfd6v" path="res://assets/grp/sys_03030.png" id="13_p84jc"]
 
 [sub_resource type="ButtonGroup" id="ButtonGroup_fvqyc"]
 
@@ -235,7 +235,7 @@ button_group = SubResource("ButtonGroup_fvqyc")
 texture_pressed = SubResource("AtlasTexture_hv4mg")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="LongPressSkipYes" type="TextureButton" parent="PageList/Option1/LongPressSkip" index="1"]
 layout_mode = 2
@@ -244,7 +244,7 @@ button_group = SubResource("ButtonGroup_fvqyc")
 texture_pressed = SubResource("AtlasTexture_fi4ja")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="MsgWait" type="HBoxContainer" parent="PageList/Option1" index="1"]
 layout_mode = 0
@@ -262,7 +262,7 @@ button_group = SubResource("ButtonGroup_kvry6")
 texture_pressed = SubResource("AtlasTexture_p84jc")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option1/MsgWait" index="1"]
 layout_mode = 2
@@ -272,7 +272,7 @@ button_group = SubResource("ButtonGroup_kvry6")
 texture_pressed = SubResource("AtlasTexture_m5qo3")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button3" type="TextureButton" parent="PageList/Option1/MsgWait" index="2"]
 layout_mode = 2
@@ -282,7 +282,7 @@ button_group = SubResource("ButtonGroup_kvry6")
 texture_pressed = SubResource("AtlasTexture_ojnhc")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button4" type="TextureButton" parent="PageList/Option1/MsgWait" index="3"]
 layout_mode = 2
@@ -292,7 +292,7 @@ button_group = SubResource("ButtonGroup_kvry6")
 texture_pressed = SubResource("AtlasTexture_0w33h")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="MsgCutOptin" type="HBoxContainer" parent="PageList/Option1" index="2"]
 layout_mode = 0
@@ -310,7 +310,7 @@ button_group = SubResource("ButtonGroup_jifwb")
 texture_pressed = SubResource("AtlasTexture_jifwb")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="MsgCutOptinRead" type="TextureButton" parent="PageList/Option1/MsgCutOptin" index="1"]
 layout_mode = 2
@@ -320,7 +320,7 @@ button_group = SubResource("ButtonGroup_jifwb")
 texture_pressed = SubResource("AtlasTexture_li33v")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wait" type="HBoxContainer" parent="PageList/Option1" index="3"]
 layout_mode = 0
@@ -338,7 +338,7 @@ button_group = SubResource("ButtonGroup_li33v")
 texture_pressed = SubResource("AtlasTexture_kvry6")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="WaitNormal" type="TextureButton" parent="PageList/Option1/Wait" index="1"]
 layout_mode = 2
@@ -348,7 +348,7 @@ button_group = SubResource("ButtonGroup_li33v")
 texture_pressed = SubResource("AtlasTexture_x3o0d")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="AutoMax" type="TextureProgressBar" parent="PageList/Option1" index="4"]
 layout_mode = 0
@@ -418,14 +418,14 @@ texture_disabled = SubResource("AtlasTexture_48jvx")
 texture_focused = SubResource("AtlasTexture_48jvx")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option1/AutoMaxBtnList" index="1"]
 layout_mode = 2
 texture_normal = SubResource("AtlasTexture_50byg")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="WindowAlphaBtnList" type="HBoxContainer" parent="PageList/Option1" index="10"]
 layout_mode = 0
@@ -444,14 +444,14 @@ texture_disabled = SubResource("AtlasTexture_48jvx")
 texture_focused = SubResource("AtlasTexture_48jvx")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option1/WindowAlphaBtnList" index="1"]
 layout_mode = 2
 texture_normal = SubResource("AtlasTexture_50byg")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="WindowAlphaVisBtnList" type="HBoxContainer" parent="PageList/Option1" index="11"]
 layout_mode = 0
@@ -469,13 +469,13 @@ texture_hover = SubResource("AtlasTexture_48jvx")
 texture_disabled = SubResource("AtlasTexture_48jvx")
 texture_focused = SubResource("AtlasTexture_48jvx")
 script = ExtResource("8_ojnhc")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option1/WindowAlphaVisBtnList" index="1"]
 layout_mode = 2
 texture_normal = SubResource("AtlasTexture_50byg")
 script = ExtResource("8_ojnhc")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="WindowAlphaNovelBtnList" type="HBoxContainer" parent="PageList/Option1" index="12"]
 layout_mode = 0
@@ -493,13 +493,13 @@ texture_hover = SubResource("AtlasTexture_48jvx")
 texture_disabled = SubResource("AtlasTexture_48jvx")
 texture_focused = SubResource("AtlasTexture_48jvx")
 script = ExtResource("8_ojnhc")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option1/WindowAlphaNovelBtnList" index="1"]
 layout_mode = 2
 texture_normal = SubResource("AtlasTexture_50byg")
 script = ExtResource("8_ojnhc")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="HBoxContainer5" type="HBoxContainer" parent="PageList/Option1" index="13"]
 layout_mode = 0
@@ -517,13 +517,13 @@ texture_hover = SubResource("AtlasTexture_48jvx")
 texture_disabled = SubResource("AtlasTexture_48jvx")
 texture_focused = SubResource("AtlasTexture_48jvx")
 script = ExtResource("8_ojnhc")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option1/HBoxContainer5" index="1"]
 layout_mode = 2
 texture_normal = SubResource("AtlasTexture_50byg")
 script = ExtResource("8_ojnhc")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Option2" type="TextureRect" parent="PageList" index="1"]
 visible = false
@@ -549,7 +549,7 @@ button_group = SubResource("ButtonGroup_n8qpb")
 texture_pressed = SubResource("AtlasTexture_40hc7")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option2/YesNoBtnList" index="1"]
 layout_mode = 2
@@ -559,7 +559,7 @@ button_group = SubResource("ButtonGroup_n8qpb")
 texture_pressed = SubResource("AtlasTexture_n8qpb")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="VBoxContainer" type="VBoxContainer" parent="PageList/Option2" index="1"]
 layout_mode = 0
@@ -609,14 +609,14 @@ texture_disabled = SubResource("AtlasTexture_48jvx")
 texture_focused = SubResource("AtlasTexture_48jvx")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option2/VolumeBtnList/HBoxContainer" index="1"]
 layout_mode = 2
 texture_normal = SubResource("AtlasTexture_50byg")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="PageList/Option2/VolumeBtnList" index="1"]
 layout_mode = 2
@@ -631,14 +631,14 @@ texture_disabled = SubResource("AtlasTexture_48jvx")
 texture_focused = SubResource("AtlasTexture_48jvx")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option2/VolumeBtnList/HBoxContainer2" index="1"]
 layout_mode = 2
 texture_normal = SubResource("AtlasTexture_50byg")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="HBoxContainer3" type="HBoxContainer" parent="PageList/Option2/VolumeBtnList" index="2"]
 layout_mode = 2
@@ -653,14 +653,14 @@ texture_disabled = SubResource("AtlasTexture_48jvx")
 texture_focused = SubResource("AtlasTexture_48jvx")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option2/VolumeBtnList/HBoxContainer3" index="1"]
 layout_mode = 2
 texture_normal = SubResource("AtlasTexture_50byg")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="HBoxContainer4" type="HBoxContainer" parent="PageList/Option2/VolumeBtnList" index="3"]
 layout_mode = 2
@@ -675,14 +675,14 @@ texture_disabled = SubResource("AtlasTexture_48jvx")
 texture_focused = SubResource("AtlasTexture_48jvx")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option2/VolumeBtnList/HBoxContainer4" index="1"]
 layout_mode = 2
 texture_normal = SubResource("AtlasTexture_50byg")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="PageVoiceBtnList" type="HBoxContainer" parent="PageList/Option2" index="3"]
 layout_mode = 0
@@ -700,7 +700,7 @@ button_group = SubResource("ButtonGroup_e1dmw")
 texture_pressed = SubResource("AtlasTexture_ahuwn")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option2/PageVoiceBtnList" index="1"]
 layout_mode = 2
@@ -710,7 +710,7 @@ button_group = SubResource("ButtonGroup_e1dmw")
 texture_pressed = SubResource("AtlasTexture_fvqyc")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="EroVoiceBtnList" type="HBoxContainer" parent="PageList/Option2" index="4"]
 layout_mode = 0
@@ -728,7 +728,7 @@ button_group = SubResource("ButtonGroup_ahuwn")
 texture_pressed = SubResource("AtlasTexture_0qdmk")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option2/EroVoiceBtnList" index="1"]
 layout_mode = 2
@@ -738,7 +738,7 @@ button_group = SubResource("ButtonGroup_ahuwn")
 texture_pressed = SubResource("AtlasTexture_8k7r5")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Option3" type="TextureRect" parent="PageList" index="2"]
 visible = false
@@ -769,7 +769,7 @@ button_group = SubResource("ButtonGroup_x3o0d")
 texture_pressed = SubResource("AtlasTexture_7xsla")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option3/CharVoiceList/HBoxContainer" index="1"]
 layout_mode = 2
@@ -779,7 +779,7 @@ button_group = SubResource("ButtonGroup_x3o0d")
 texture_pressed = SubResource("AtlasTexture_2ox32")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="PageList/Option3/CharVoiceList" index="1"]
 layout_mode = 2
@@ -793,7 +793,7 @@ button_group = SubResource("ButtonGroup_m5qo3")
 texture_pressed = SubResource("AtlasTexture_7xsla")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option3/CharVoiceList/HBoxContainer2" index="1"]
 layout_mode = 2
@@ -803,7 +803,7 @@ button_group = SubResource("ButtonGroup_m5qo3")
 texture_pressed = SubResource("AtlasTexture_2ox32")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="HBoxContainer3" type="HBoxContainer" parent="PageList/Option3/CharVoiceList" index="2"]
 layout_mode = 2
@@ -817,7 +817,7 @@ button_group = SubResource("ButtonGroup_ojnhc")
 texture_pressed = SubResource("AtlasTexture_7xsla")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option3/CharVoiceList/HBoxContainer3" index="1"]
 layout_mode = 2
@@ -827,7 +827,7 @@ button_group = SubResource("ButtonGroup_ojnhc")
 texture_pressed = SubResource("AtlasTexture_2ox32")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="HBoxContainer4" type="HBoxContainer" parent="PageList/Option3/CharVoiceList" index="3"]
 layout_mode = 2
@@ -841,7 +841,7 @@ button_group = SubResource("ButtonGroup_0w33h")
 texture_pressed = SubResource("AtlasTexture_7xsla")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option3/CharVoiceList/HBoxContainer4" index="1"]
 layout_mode = 2
@@ -851,7 +851,7 @@ button_group = SubResource("ButtonGroup_0w33h")
 texture_pressed = SubResource("AtlasTexture_2ox32")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="HBoxContainer5" type="HBoxContainer" parent="PageList/Option3/CharVoiceList" index="4"]
 layout_mode = 2
@@ -865,7 +865,7 @@ button_group = SubResource("ButtonGroup_7xsla")
 texture_pressed = SubResource("AtlasTexture_7xsla")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option3/CharVoiceList/HBoxContainer5" index="1"]
 layout_mode = 2
@@ -875,7 +875,7 @@ button_group = SubResource("ButtonGroup_7xsla")
 texture_pressed = SubResource("AtlasTexture_2ox32")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="HBoxContainer6" type="HBoxContainer" parent="PageList/Option3/CharVoiceList" index="5"]
 layout_mode = 2
@@ -889,7 +889,7 @@ button_group = SubResource("ButtonGroup_2ox32")
 texture_pressed = SubResource("AtlasTexture_7xsla")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option3/CharVoiceList/HBoxContainer6" index="1"]
 layout_mode = 2
@@ -899,7 +899,7 @@ button_group = SubResource("ButtonGroup_2ox32")
 texture_pressed = SubResource("AtlasTexture_2ox32")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="HBoxContainer7" type="HBoxContainer" parent="PageList/Option3/CharVoiceList" index="6"]
 layout_mode = 2
@@ -913,7 +913,7 @@ button_group = SubResource("ButtonGroup_eqhdx")
 texture_pressed = SubResource("AtlasTexture_7xsla")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option3/CharVoiceList/HBoxContainer7" index="1"]
 layout_mode = 2
@@ -923,7 +923,7 @@ button_group = SubResource("ButtonGroup_eqhdx")
 texture_pressed = SubResource("AtlasTexture_2ox32")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="HBoxContainer8" type="HBoxContainer" parent="PageList/Option3/CharVoiceList" index="7"]
 layout_mode = 2
@@ -937,7 +937,7 @@ button_group = SubResource("ButtonGroup_48jvx")
 texture_pressed = SubResource("AtlasTexture_7xsla")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option3/CharVoiceList/HBoxContainer8" index="1"]
 layout_mode = 2
@@ -947,7 +947,7 @@ button_group = SubResource("ButtonGroup_48jvx")
 texture_pressed = SubResource("AtlasTexture_2ox32")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="HBoxContainer9" type="HBoxContainer" parent="PageList/Option3/CharVoiceList" index="8"]
 layout_mode = 2
@@ -961,7 +961,7 @@ button_group = SubResource("ButtonGroup_50byg")
 texture_pressed = SubResource("AtlasTexture_7xsla")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option3/CharVoiceList/HBoxContainer9" index="1"]
 layout_mode = 2
@@ -971,7 +971,7 @@ button_group = SubResource("ButtonGroup_50byg")
 texture_pressed = SubResource("AtlasTexture_2ox32")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="HBoxContainer10" type="HBoxContainer" parent="PageList/Option3/CharVoiceList" index="9"]
 layout_mode = 2
@@ -985,7 +985,7 @@ button_group = SubResource("ButtonGroup_40hc7")
 texture_pressed = SubResource("AtlasTexture_7xsla")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="PageList/Option3/CharVoiceList/HBoxContainer10" index="1"]
 layout_mode = 2
@@ -995,7 +995,7 @@ button_group = SubResource("ButtonGroup_40hc7")
 texture_pressed = SubResource("AtlasTexture_2ox32")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="TextureRect3" type="TextureRect" parent="." index="8"]
 layout_mode = 0
@@ -1032,7 +1032,7 @@ texture_hover = SubResource("AtlasTexture_c2m61")
 texture_disabled = SubResource("AtlasTexture_c2m61")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("12_x3o0d")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="OptionList" index="1"]
 layout_mode = 2
@@ -1045,7 +1045,7 @@ texture_hover = SubResource("AtlasTexture_72mhw")
 texture_disabled = SubResource("AtlasTexture_72mhw")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("12_x3o0d")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button3" type="TextureButton" parent="OptionList" index="2"]
 layout_mode = 2
@@ -1058,7 +1058,7 @@ texture_hover = SubResource("AtlasTexture_61p5j")
 texture_disabled = SubResource("AtlasTexture_61p5j")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("12_x3o0d")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Default" type="TextureButton" parent="." index="11"]
 layout_mode = 1
@@ -1080,4 +1080,4 @@ texture_disabled = SubResource("AtlasTexture_e1dmw")
 texture_focused = SubResource("AtlasTexture_e1dmw")
 script = ExtResource("8_ojnhc")
 ClickStream = ExtResource("6_m5qo3")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"

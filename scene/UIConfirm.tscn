@@ -1,12 +1,12 @@
 [gd_scene load_steps=16 format=3 uid="uid://b8606yyc0k403"]
 
-[ext_resource type="Script" uid="uid://gp5glcollg5p" path="res://script/UIConfirm.cs" id="1_1ipbv"]
-[ext_resource type="Texture2D" uid="uid://drerrl4salxby" path="res://assets/grp/sys_00100.png" id="3_gqeii"]
-[ext_resource type="Texture2D" uid="uid://dr0gcwfsp0q0n" path="res://assets/grp/sys_00101.png" id="5_3g2g7"]
-[ext_resource type="Script" uid="uid://cfj5h2ne5rpx" path="res://script/Wa2Button.cs" id="6_xfnwm"]
-[ext_resource type="AudioStream" uid="uid://dyxtuvb8mcn5g" path="res://assets/se/SE_8905.WAV" id="7_1m5mo"]
-[ext_resource type="Texture2D" uid="uid://bcrxkfog6v6sa" path="res://assets/grp/sys_00110.png" id="8_dtqvg"]
-[ext_resource type="AudioStream" uid="uid://cj3qrdicoboyc" path="res://assets/se/SE_9015.WAV" id="8_yj3s7"]
+[ext_resource type="Script" uid="uid://bx3c4hka0g1r6" path="res://script/UIConfirm.cs" id="1_1ipbv"]
+[ext_resource type="Texture2D" uid="uid://dyxm13hlp3cky" path="res://assets/grp/sys_00100.png" id="3_gqeii"]
+[ext_resource type="Texture2D" uid="uid://d1ld0k0rb23ks" path="res://assets/grp/sys_00101.png" id="5_3g2g7"]
+[ext_resource type="Script" uid="uid://dpe74rbpryjms" path="res://script/Wa2Button.cs" id="6_xfnwm"]
+[ext_resource type="AudioStream" uid="uid://boxq6hcoh6c61" path="res://assets/se/SE_8905.WAV" id="7_1m5mo"]
+[ext_resource type="Texture2D" uid="uid://blg1e8epw6xmu" path="res://assets/grp/sys_00110.png" id="8_dtqvg"]
+[ext_resource type="AudioStream" uid="uid://vshbnt3jq62c" path="res://assets/se/SE_9015.WAV" id="8_yj3s7"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_gx5fx"]
 font_size = 18
@@ -121,7 +121,7 @@ texture_disabled = SubResource("AtlasTexture_xf07o")
 texture_focused = SubResource("AtlasTexture_x4vs5")
 script = ExtResource("6_xfnwm")
 ClickStream = ExtResource("7_1m5mo")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="Wa2Button2" type="TextureButton" parent="ConfirmMessage/VBoxContainer"]
 layout_mode = 2
@@ -132,7 +132,7 @@ texture_disabled = SubResource("AtlasTexture_455ds")
 texture_focused = SubResource("AtlasTexture_a1nol")
 script = ExtResource("6_xfnwm")
 ClickStream = ExtResource("8_yj3s7")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
 
 [node name="TipMessage" type="TextureRect" parent="."]
 visible = false

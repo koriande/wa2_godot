@@ -1,7 +1,7 @@
 [gd_scene load_steps=5 format=3 uid="uid://nxk5i6p43qpl"]
 
-[ext_resource type="Shader" uid="uid://dd4pkmct7k0u4" path="res://shader/mask.gdshader" id="2_8703q"]
-[ext_resource type="Script" uid="uid://ch3fjcpjwskoj" path="res://script/Wa2Image.cs" id="2_kdes6"]
+[ext_resource type="Shader" uid="uid://ceeuvsm8dkmk2" path="res://shader/mask.gdshader" id="2_8703q"]
+[ext_resource type="Script" uid="uid://c3ds4of1bbnft" path="res://script/Wa2Image.cs" id="2_kdes6"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_3lwoc"]
 shader = ExtResource("2_8703q")

@@ -1,6 +1,6 @@
 [gd_resource type="SpriteFrames" load_steps=62 format=3 uid="uid://bevfj6cttb62h"]
 
-[ext_resource type="Texture2D" uid="uid://cyae2avj5ritd" path="res://assets/grp/スポットライト.png" id="1_v3fhi"]
+[ext_resource type="Texture2D" uid="uid://bsa2nve6vgfm7" path="res://assets/grp/スポットライト.png" id="1_v3fhi"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_tn7ls"]
 atlas = ExtResource("1_v3fhi")

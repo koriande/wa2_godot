@@ -1,14 +1,14 @@
-[gd_scene load_steps=49 format=3 uid="uid://bblla2fup6lge"]
+[gd_scene load_steps=47 format=3 uid="uid://bblla2fup6lge"]
 
-[ext_resource type="Script" uid="uid://bbb02olkeg8w7" path="res://script/Wa2EngineMain.cs" id="1_wdeo5"]
-[ext_resource type="Script" uid="uid://bo8ltnuy2cw5j" path="res://script/Wa2SoundMgr.cs" id="2_w3y5b"]
-[ext_resource type="Script" uid="uid://i2txg74b6v3t" path="res://script/AnimatorMgr.cs" id="2_ycdy4"]
-[ext_resource type="Script" uid="uid://7o38nrw6moms" path="res://script/Wa2Viewport.cs" id="3_0aff7"]
+[ext_resource type="Script" uid="uid://ch73ewmehgoa7" path="res://script/Wa2EngineMain.cs" id="1_wdeo5"]
+[ext_resource type="Script" uid="uid://cb8hboxujbav7" path="res://script/Wa2SoundMgr.cs" id="2_w3y5b"]
+[ext_resource type="Script" uid="uid://dg7ecxbs6u80c" path="res://script/AnimatorMgr.cs" id="2_ycdy4"]
+[ext_resource type="Script" uid="uid://xx1htw5rul3n" path="res://script/Wa2Viewport.cs" id="3_0aff7"]
 [ext_resource type="PackedScene" uid="uid://8iltc13k4sm1" path="res://scene/AdvMain.tscn" id="3_ww1q6"]
-[ext_resource type="Script" uid="uid://bevuj2vq1wbno" path="res://script/SubtitleMgr.cs" id="4_074og"]
-[ext_resource type="Script" uid="uid://ch3fjcpjwskoj" path="res://script/Wa2Image.cs" id="4_jqvt3"]
-[ext_resource type="Script" uid="uid://bplbwgh74r3w5" path="res://script/Wa2UiMgr.cs" id="4_p6nqb"]
-[ext_resource type="Shader" uid="uid://dd4pkmct7k0u4" path="res://shader/mask.gdshader" id="5_3be8l"]
+[ext_resource type="Script" uid="uid://62iuye51k75s" path="res://script/SubtitleMgr.cs" id="4_074og"]
+[ext_resource type="Script" uid="uid://c3ds4of1bbnft" path="res://script/Wa2Image.cs" id="4_jqvt3"]
+[ext_resource type="Script" uid="uid://c5olhftqw6qmq" path="res://script/Wa2UiMgr.cs" id="4_p6nqb"]
+[ext_resource type="Shader" uid="uid://ceeuvsm8dkmk2" path="res://shader/mask.gdshader" id="5_3be8l"]
 [ext_resource type="PackedScene" uid="uid://b6u3qm7g3fnoj" path="res://scene/title_menu.tscn" id="5_d5jo3"]
 [ext_resource type="Shader" uid="uid://madpfj6flwsk" path="res://shader/bg_mask.gdshader" id="6_a6jrf"]
 [ext_resource type="PackedScene" uid="uid://ikxlgfxd3sa7" path="res://scene/LoadSaveMenu.tscn" id="9_kek77"]
@@ -22,12 +22,12 @@
 [ext_resource type="PackedScene" uid="uid://dh1x6736ft2sb" path="res://scene/NovelBackLogMenu.tscn" id="18_82xsv"]
 [ext_resource type="PackedScene" uid="uid://rteyiik8w6ct" path="res://scene/SceneReplayMenu.tscn" id="19_getpj"]
 [ext_resource type="PackedScene" uid="uid://b7lnyub20p6ad" path="res://scene/VoiceMessage.tscn" id="20_ryguw"]
-[ext_resource type="Script" path="res://script/VideoPlayback.cs" id="22_xuqvo"]
-[ext_resource type="Texture2D" uid="uid://drerrl4salxby" path="res://assets/grp/sys_00100.png" id="23_lswn8"]
-[ext_resource type="Texture2D" uid="uid://dr0gcwfsp0q0n" path="res://assets/grp/sys_00101.png" id="24_a6jrf"]
-[ext_resource type="Script" uid="uid://uw3h3ty4mxjo" path="res://script/ErrorMessage.cs" id="24_xuqvo"]
-[ext_resource type="Script" uid="uid://cfj5h2ne5rpx" path="res://script/Wa2Button.cs" id="25_xuqvo"]
-[ext_resource type="AudioStream" uid="uid://dyxtuvb8mcn5g" path="res://assets/se/SE_8905.WAV" id="26_qsp4k"]
+[ext_resource type="Script" uid="uid://wlkqkv0qhi1a" path="res://script/VideoPlayback.cs" id="22_xuqvo"]
+[ext_resource type="Texture2D" uid="uid://dyxm13hlp3cky" path="res://assets/grp/sys_00100.png" id="23_lswn8"]
+[ext_resource type="Texture2D" uid="uid://d1ld0k0rb23ks" path="res://assets/grp/sys_00101.png" id="24_a6jrf"]
+[ext_resource type="Script" uid="uid://du6hk6tjtw3ku" path="res://script/ErrorMessage.cs" id="24_xuqvo"]
+[ext_resource type="Script" uid="uid://dpe74rbpryjms" path="res://script/Wa2Button.cs" id="25_xuqvo"]
+[ext_resource type="AudioStream" uid="uid://boxq6hcoh6c61" path="res://assets/se/SE_8905.WAV" id="26_qsp4k"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_tw2vm"]
 resource_local_to_scene = true
@@ -196,18 +196,12 @@ font_size = 18
 atlas = ExtResource("24_a6jrf")
 region = Rect2(0, 0, 160, 40)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_kslka"]
-load_path = "res://.godot/imported/sys_00101.png-7e696b97f0b37b53f28025965ba7f1ca.ctex"
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_htxhm"]
-atlas = SubResource("CompressedTexture2D_kslka")
+atlas = ExtResource("24_a6jrf")
 region = Rect2(0, 80, 160, 40)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_e727q"]
-load_path = "res://.godot/imported/sys_00101.png-7e696b97f0b37b53f28025965ba7f1ca.ctex"
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_jq2sk"]
-atlas = SubResource("CompressedTexture2D_e727q")
+atlas = ExtResource("24_a6jrf")
 region = Rect2(0, 40, 160, 40)
 
 [node name="EngineMain" type="Control" node_paths=PackedStringArray("BmpContainer", "AnimatorMgr", "SubtitleMgr", "ErrorMessage", "Rain", "VideoPlayer", "CharGroup", "SubViewport", "Viewport", "AdvMain", "UiMgr", "SoundMgr", "BgTexture", "MaskTexture", "WeatherParticles")]
@@ -236,7 +230,7 @@ WeatherParticles = NodePath("SubViewportContainer/SubViewport/GPUParticles2D")
 
 [node name="AnimatorMgr" type="Node" parent="."]
 script = ExtResource("2_ycdy4")
-metadata/_custom_type_script = "uid://i2txg74b6v3t"
+metadata/_custom_type_script = "uid://dg7ecxbs6u80c"
 
 [node name="SoundMgr" type="Node" parent="."]
 script = ExtResource("2_w3y5b")
@@ -272,7 +266,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("4_jqvt3")
-metadata/_custom_type_script = "uid://ch3fjcpjwskoj"
+metadata/_custom_type_script = "uid://c3ds4of1bbnft"
 
 [node name="CharGroup" type="Control" parent="SubViewportContainer/SubViewport"]
 z_index = 1
@@ -593,4 +587,4 @@ texture_disabled = SubResource("AtlasTexture_seu75")
 texture_focused = SubResource("AtlasTexture_htxhm")
 script = ExtResource("25_xuqvo")
 ClickStream = ExtResource("26_qsp4k")
-metadata/_custom_type_script = "uid://cfj5h2ne5rpx"
+metadata/_custom_type_script = "uid://dpe74rbpryjms"
