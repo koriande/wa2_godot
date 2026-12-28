@@ -6,7 +6,7 @@ This repository is not licensed as a single work. Only files explicitly identifi
 
 - License: Apache License 2.0
 - Scope: the exact paths listed in `PORTING_CODE.md`
-- Full license: `../LICENSES/Apache-2.0.txt`
+- Full license: `LICENSES/Apache-2.0.txt`
 
 These files are contributor-authored resource readers, runtime logic, shaders, Godot scenes, animation configuration, font mapping, and project integration files. They are intended to work with data supplied separately by a user. The Apache-2.0 grant covers only that original implementation and does not license referenced game data or other proprietary material.
 
@@ -52,7 +52,7 @@ The exact build flags and reproducible commands are documented in `../addons/wmv
 - Version: 16.3.0
 - Upstream source: https://github.com/aaubry/YamlDotNet
 - License: MIT
-- Full license: `../LICENSES/YamlDotNet-MIT.txt`
+- Full license: `LICENSES/YamlDotNet-MIT.txt`
 
 ## Godot Engine and other export-template components
 

@@ -2,7 +2,7 @@
 
 The following paths contain contributor-authored WA2 Godot porting code and are
 licensed under the Apache License, Version 2.0 in
-`../LICENSES/Apache-2.0.txt`:
+`LICENSES/Apache-2.0.txt`:
 
 ```text
 /script/**/*.cs
