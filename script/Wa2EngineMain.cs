@@ -188,14 +188,30 @@ public partial class Wa2EngineMain : Control
 		if (Engine == null)
 		{
 			Engine = this;
+			bool useJapanese = OS.HasFeature("jp");
 			string[] args = OS.GetCmdlineArgs();
 			foreach (string arg in args)
 			{
 				if (arg == "jp")
 				{
-					Lang = Language.JP;
-					GD.Print("JP");
+					useJapanese = true;
 				}
+			}
+			foreach (string arg in OS.GetCmdlineUserArgs())
+			{
+				if (arg == "jp")
+				{
+					useJapanese = true;
+				}
+			}
+			if (useJapanese)
+			{
+				Lang = Language.JP;
+				GD.Print("JP");
+			}
+			else if (OS.HasFeature("cn"))
+			{
+				Lang = Language.CN;
 			}
 
 			// Wa2Def.LoadSliceData("res://assets/fonts/cn/本体80.png",Wa2Def.FontSliceData);
@@ -468,6 +484,7 @@ public partial class Wa2EngineMain : Control
 			Wa2Resource.ResPath = "res://assets/";
 		}
 
+		Wa2LangAssets.ApplyLanguageResources(this, Lang == Language.JP);
 	}
 	public void InitGame()
 	{
