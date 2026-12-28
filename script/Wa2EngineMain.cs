@@ -459,6 +459,7 @@ public partial class Wa2EngineMain : Control
 	public override void _Ready()
 	{
 		// GD.Print(FrameTime);
+		GetWindow().Title = "WHITE ALBUM2";
 		
 		GetTree().SetQuitOnGoBack(false);
 		GameSav = new(this);
