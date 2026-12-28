@@ -17,6 +17,8 @@ licensed under the Apache License, Version 2.0 in
 /export_presets.cfg
 /tools/**/*.py
 /tools/**/*.md
+/tools/**/*.sh
+/tools/**/*.ps1
 ```
 
 Anyone may fork, use, modify, port, and redistribute these covered files in a

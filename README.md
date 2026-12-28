@@ -12,7 +12,7 @@
 ## 从源码构建
 1. 安装 Godot 4.7 .NET 和目标平台的导出模板。
 2. 准备带中文补丁的 PC 版游戏目录，运行 `python3 tools/extract_assets.py --game-root "/path/to/游戏目录"`，提取界面图片、位图字体、系统音效和应用图标；详细说明见 [tools/README.md](tools/README.md)。
-3. 用 Godot 打开项目（或执行 `godot --headless --path . --import`）导入资源，然后使用导出预设构建。
+3. 用 Godot 打开项目（或执行 `godot --headless --path . --import`）导入资源，然后运行 `python3 tools/build.py <预设名>` 构建发布包，例如 `python3 tools/build.py macOS_cn macOS_jp`；输出文件名和平台要求见 [tools/README.md](tools/README.md)。
 
 ## 许可与素材边界
 

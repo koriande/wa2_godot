@@ -48,9 +48,39 @@ After extraction, let Godot import the files:
 godot --headless --path . --import
 ```
 
-Then run or export the project with Godot 4.7 .NET. On desktop, the game asks
-for the game folder at first launch and stores the selection in
-`user://wa2_paths.cfg`.
+On desktop, the game asks for the game folder at first launch and stores the
+selection in `user://wa2_paths.cfg`.
 
-Do not commit the extracted files: the repository's `.gitignore` excludes them,
-and original game assets remain subject to their respective rights holders.
+## Building releases
+
+Release builds use the project's export presets. After extracting the local
+assets, build one or more presets with:
+
+```bash
+python3 tools/build.py --list
+python3 tools/build.py macOS_cn macOS_jp
+python3 tools/build.py android_cn android_jp
+python3 tools/build.py windows_cn
+```
+
+`--all` builds every preset. The script looks for the Godot 4.7 editor
+executable automatically; set `GODOT` or pass `--godot /path/to/Godot` if it is
+not in a standard location. Android and Windows builds additionally require
+the matching Godot export templates and platform SDKs.
+
+Output files are written to the paths configured in `export_presets.cfg`:
+
+```text
+build/wa2_godot_<lang>_macos_universal.dmg
+build/wa2_godot_<lang>_android_arm64.apk
+build/wa2_godot_<lang>_windows_x86_64.zip
+```
+
+For macOS, the build script exports directly to a `WHITE ALBUM2.app` bundle,
+sets its Info.plist display name, re-signs it, and packages the DMG. Use
+`tools/build.py` for macOS releases; exporting a DMG directly from the Godot
+editor would use the internal project name `wa2.app` instead.
+
+Do not commit the extracted files or `build/` outputs: the repository's
+`.gitignore` excludes them, and original game assets remain subject to their
+respective rights holders.
