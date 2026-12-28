@@ -47,6 +47,9 @@ config.log
 /addons/wmv_video/bin/android/arm64-v8a/libwmv_video_v0_5.android.*.so
 /addons/wmv_video/bin/~*.dll*
 
+# Local backup of the previous project file
+/wa2.csproj.old
+
 # Local editor/tool state
 .VSCodeCounter/
 .vscode/
@@ -69,6 +72,7 @@ xcuserdata/
 
 # Original game data and user-provided media: not redistributable here
 *.pak
+*.PAK
 *.ogg
 *.wav
 *.WAV
@@ -76,9 +80,10 @@ xcuserdata/
 *.ogv
 *.zip
 /assets/grp/
+/assets/grp_jp/
 /assets/movie/
 /assets/se/
-/assets/IC/
+/assets/IC
 /assets/fonts/cn/
 /assets/fonts/jp/
 /assets/fonts/fzzyjt.ttf
