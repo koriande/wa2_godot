@@ -205,7 +205,7 @@ public partial class TitleMenu : Control
 		if (_engine.ReplayMode > 0)
 		{
 			AnimationPlayer.Play("open");
-			AnimationPlayer.Advance(AnimationPlayer.CurrentAnimation.Length);
+			AnimationPlayer.Advance(AnimationPlayer.CurrentAnimationLength);
 			_engine.UiMgr.OpenSceneReplayMenu();
 		}
 		else
@@ -231,7 +231,7 @@ public partial class TitleMenu : Control
 		{
 			if (AnimationPlayer.CurrentAnimation != "close")
 			{
-				AnimationPlayer.Advance(AnimationPlayer.CurrentAnimation.Length);
+				AnimationPlayer.Advance(AnimationPlayer.CurrentAnimationLength);
 			}
 
 		}
